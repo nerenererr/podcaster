@@ -10,149 +10,124 @@
     <title>Podcaster</title>
 </head>
 <body>
-    <aside class="sidebar">
-        <header>
-            <h1><a href="index.html">Podcaster</a></h1>
-        </header>
-        <nav>
-            <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="#">My library</a></li>
-                <li><a href="#">News</a></li>
-            </ul>
+    <div class="loader" aria-hidden="true"></div>
+    <div class="layout">
+    <header class="siteHeader">
+        <a class="siteHeaderLogo" href="index.html">Podcaster</a>
+        <nav aria-label="Main">
+        <ul class="siteNavList">
+            <li><a class="siteNavLink siteNavLinkActive" aria-current="page" href="index.html">Home</a></li>
+            <li><a class="siteNavLink" href="#">My library</a></li>
+            <li><a class="siteNavLink" href="#">News</a></li>
+        </ul>
         </nav>
-        <section class="continue">
-            <h2>Continue listening</h2>
-            <img src="" alt="Recently played podcast">
-        </section>
-        <a href="#" class="login">Log in</a>
-    </aside>
-    <main>
+        <a class="nowPlaying" href="episode.html">
+        <span class="nowPlayingLabel">Continue listening</span>
+        <img class="nowPlayingImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="" width="120" height="120">
+        <span class="nowPlayingTitle">Ep. 1 · The Keeper Who Collected Weather</span>
+        </a>
+        <a class="button siteHeaderLogin" href="#">Log in</a>
+    </header>
+    <main class="panel">
+        <section aria-labelledby="catalogTitle">
         <div class="toolbar">
-            <label for="filter" class="visually-hidden">Filter</label>
-            <select id="filter" name="filter"></select>
-                <option value="">Filter...</option>
-                <option value="tech">Tecnología</option>
-                <option value="humor">Humor</option>
-                <option value="cine">Cine</option>
-            </select>
+            <h1 class="toolbarTitle" id="catalogTitle">Discover podcasts</h1>
+            <div class="toolbarActions">
+            <p class="badge"><span>12</span><span class="visuallyHidden"> podcasts shown</span></p>
+            <form class="search" role="search" action="index.html">
+                <label class="visuallyHidden" for="podcastFilter">Filter podcasts</label>
+                <input class="searchInput" type="search" id="podcastFilter" name="q" placeholder="Filter podcasts...">
+            </form>
+            </div>
         </div>
-        <section class="shelves">
-            <ul class="shelf">
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-            </ul>
-            <ul class="shelf">
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-            </ul>
-            <ul class="shelf">
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-                <li>
-                    <article class="card">
-                        <a href="podcast.html">
-                            <img src="" alt="Cover of">
-                            <h3></h3>
-                            <p></p>
-                        </a>
-                    </article>
-                </li>
-            </ul>
+        <div class="podcastGrid">
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="Cover of The Lighthouse Hour: a striped lighthouse under a yellow sun" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">The Lighthouse Hour</h2>
+                <p class="podcastCardAuthor">Author: Inés Varela</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-02_mhot3j.png" alt="Cover of Midsummer Tales: a big yellow sun over fields and orange bushes" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Midsummer Tales</h2>
+                <p class="podcastCardAuthor">Author: Oskar Lindqvist</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-03_cfthwn.png" alt="Cover of Forest Notes: a dense pine forest under a red sun" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Forest Notes</h2>
+                <p class="podcastCardAuthor">Author: Maren Holt</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-04_twpviq.png" alt="Cover of Slow Tide: a small sailing boat on blue waves at sunset" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Slow Tide</h2>
+                <p class="podcastCardAuthor">Author: Teo Albareda</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-05_c4vafb.png" alt="Cover of Paper Moon Radio: a crescent moon and stars over dark hills" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Paper Moon Radio</h2>
+                <p class="podcastCardAuthor">Author: Lucía Ferrer</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-06_mzhh6o.png" alt="Cover of Pinecone Diaries: a red tent between pine trees" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Pinecone Diaries</h2>
+                <p class="podcastCardAuthor">Author: Hugo Brandt</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-07_qa2lhk.png" alt="Cover of Kettle &amp; Kindling: a steaming blue kettle on an orange background" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Kettle &amp; Kindling</h2>
+                <p class="podcastCardAuthor">Author: Nora Vidal</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-08_huagel.png" alt="Cover of The Field Recorder: a microphone surrounded by sound waves" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">The Field Recorder</h2>
+                <p class="podcastCardAuthor">Author: Elias Mork</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-09_pt5s7a.png" alt="Cover of Low Clouds: green mountains wrapped in white clouds" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Low Clouds</h2>
+                <p class="podcastCardAuthor">Author: Aina Soler</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-10_u6qpi3.png" alt="Cover of Island Hours: a tiny island with pines and a red cabin" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Island Hours</h2>
+                <p class="podcastCardAuthor">Author: Rasmus Berg</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-11_glh6rr.png" alt="Cover of Wildflower Almanac: colourful wildflowers in a meadow" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Wildflower Almanac</h2>
+                <p class="podcastCardAuthor">Author: Clara Montes</p>
+            </a>
+            </article>
+            <article class="podcastCard">
+            <a class="podcastCardLink" href="podcast.html">
+                <img class="podcastCardImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-12_y0homy.png" alt="Cover of Night Ferry: a ferry crossing a dark sea under the moon" width="140" height="140" loading="lazy">
+                <h2 class="podcastCardTitle">Night Ferry</h2>
+                <p class="podcastCardAuthor">Author: Jon Arrieta</p>
+            </a>
+            </article>
+        </div>
         </section>
     </main>
+    </div>
 </body>
 </html>

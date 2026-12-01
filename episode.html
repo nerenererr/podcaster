@@ -6,10 +6,60 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <title>The Keeper Who Collected Weather · The Lighthouse Hour · Podcaster</title>
 </head>
 <body>
-    
+    <div class="loader" aria-hidden="true"></div>
+    <div class="layout">
+    <header class="siteHeader">
+        <a class="siteHeaderLogo" href="index.html">Podcaster</a>
+        <nav aria-label="Main">
+        <ul class="siteNavList">
+            <li><a class="siteNavLink" href="index.html">Home</a></li>
+            <li><a class="siteNavLink" href="#">My library</a></li>
+            <li><a class="siteNavLink" href="#">News</a></li>
+        </ul>
+        </nav>
+        <a class="nowPlaying" href="episode.html">
+        <span class="nowPlayingLabel">Continue listening</span>
+        <img class="nowPlayingImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="" width="120" height="120">
+        <span class="nowPlayingTitle">Ep. 1 · The Keeper Who Collected Weather</span>
+        </a>
+        <a class="button siteHeaderLogin" href="#">Log in</a>
+    </header>
+    <main class="panel">
+        <div class="detail">
+        <aside class="podcastInfo card">
+            <a class="podcastInfoImageLink" href="podcast.html"><img class="podcastInfoImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="Cover of The Lighthouse Hour: a striped lighthouse under a yellow sun" width="260" height="260"></a>
+            <div class="podcastInfoBlock">
+            <h2 class="podcastInfoTitle"><a class="podcastInfoLink" href="podcast.html">The Lighthouse Hour</a></h2>
+            <p class="podcastInfoAuthor">by <a class="podcastInfoLink" href="podcast.html">Inés Varela</a></p>
+            </div>
+            <div class="podcastInfoBlock">
+            <h3 class="podcastInfoLabel">Description:</h3>
+            <p class="podcastInfoDescription">Weekly stories from the edge of the sea: lighthouse keepers, storms, lost ships and the small rituals that kept the lights burning. Recorded on a windy cliff in Galicia.</p>
+            </div>
+        </aside>
+        <article class="episode card">
+            <p class="episodeKicker">Episode 1 · <time datetime="2026-11-24">24/11/2026</time> · <time datetime="PT44M12S">44:12</time></p>
+            <h1 class="episodeTitle">The Keeper Who Collected Weather</h1>
+            <div class="episodeDescription">
+            <p>In the winter of 1931, the keeper of a small Atlantic lighthouse started writing down the weather <strong>three times a day</strong>. He kept going for twenty-two years, filling forty notebooks with wind, rain, fog and the occasional drawing of a seagull.</p>
+            <p>This week we open those notebooks with his granddaughter and a meteorologist who turned them into one of the longest handwritten weather records on the coast. In this episode:</p>
+            <ul>
+                <li>How a keeper measured wind without instruments.</li>
+                <li>The great storm of February 1941, hour by hour.</li>
+                <li>Why fog was the most feared weather of all.</li>
+            </ul>
+            <p>Want to dig deeper? Read about the life of a <a href="https://en.wikipedia.org/wiki/Lighthouse_keeper">lighthouse keeper</a> or learn how sailors still describe the wind with the <a href="https://en.wikipedia.org/wiki/Beaufort_scale">Beaufort scale</a>.</p>
+            </div>
+            <audio class="episodePlayer" controls preload="metadata" src="https://res.cloudinary.com/YOUR_CLOUD_NAME/video/upload/episode01.mp3">
+            Your browser does not support the audio element. <a href="https://res.cloudinary.com/YOUR_CLOUD_NAME/video/upload/episode01.mp3">Download the episode</a>.
+            </audio>
+        </article>
+        </div>
+    </main>
+    </div>
 </body>
 </html>

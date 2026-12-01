@@ -6,10 +6,145 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <title>The Lighthouse Hour · Podcaster</title>
 </head>
 <body>
-    
+    <div class="loader" aria-hidden="true"></div>
+    <div class="layout">
+    <header class="siteHeader">
+        <a class="siteHeaderLogo" href="index.html">Podcaster</a>
+        <nav aria-label="Main">
+        <ul class="siteNavList">
+            <li><a class="siteNavLink" href="index.html">Home</a></li>
+            <li><a class="siteNavLink" href="#">My library</a></li>
+            <li><a class="siteNavLink" href="#">News</a></li>
+        </ul>
+        </nav>
+        <a class="nowPlaying" href="episode.html">
+        <span class="nowPlayingLabel">Continue listening</span>
+        <img class="nowPlayingImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="" width="120" height="120">
+        <span class="nowPlayingTitle">Ep. 1 · The Keeper Who Collected Weather</span>
+        </a>
+        <a class="button siteHeaderLogin" href="#">Log in</a>
+    </header>
+    <main class="panel">
+        <div class="detail">
+        <aside class="podcastInfo card">
+            <img class="podcastInfoImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-01_eqdh1l.png" alt="Cover of The Lighthouse Hour: a striped lighthouse under a yellow sun" width="260" height="260">
+            <div class="podcastInfoBlock">
+            <h1 class="podcastInfoTitle">The Lighthouse Hour</h1>
+            <p class="podcastInfoAuthor">by Inés Varela</p>
+            </div>
+            <div class="podcastInfoBlock">
+            <h3 class="podcastInfoLabel">Description:</h3>
+            <p class="podcastInfoDescription">Weekly stories from the edge of the sea: lighthouse keepers, storms, lost ships and the small rituals that kept the lights burning. Recorded on a windy cliff in Galicia.</p>
+            </div>
+        </aside>
+        <section class="episodes" aria-labelledby="episodesTitle">
+            <div class="card episodesCount">
+            <h2 class="episodesCountTitle" id="episodesTitle">Episodes: 12</h2>
+            </div>
+            <div class="card episodesTableWrap" role="region" aria-labelledby="episodesTitle" tabindex="0">
+            <table class="episodesTable">
+                <caption class="visuallyHidden">Episodes of The Lighthouse Hour</caption>
+                <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Date</th>
+                    <th scope="col">Duration</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">The Keeper Who Collected Weather</a></td>
+                    <td><time datetime="2026-11-24">24/11/2026</time></td>
+                    <td><time datetime="PT44M12S">44:12</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Fog Signals and Other Love Letters</a></td>
+                    <td><time datetime="2026-11-17">17/11/2026</time></td>
+                    <td><time datetime="PT38M47S">38:47</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">A Map of Every Shipwreck</a></td>
+                    <td><time datetime="2026-11-10">10/11/2026</time></td>
+                    <td><time datetime="PT51M3S">51:03</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">The Lamp Room at Midnight</a></td>
+                    <td><time datetime="2026-11-03">3/11/2026</time></td>
+                    <td><time datetime="PT29M58S">29:58</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Seabirds, Storms and Small Talk</a></td>
+                    <td><time datetime="2026-10-27">27/10/2026</time></td>
+                    <td><time datetime="PT42M30S">42:30</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">When the Light Went Electric</a></td>
+                    <td><time datetime="2026-10-20">20/10/2026</time></td>
+                    <td><time datetime="PT47M15S">47:15</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">The Island That Ran Out of Matches</a></td>
+                    <td><time datetime="2026-10-13">13/10/2026</time></td>
+                    <td><time datetime="PT33M9S">33:09</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Lenses: A Love Story</a></td>
+                    <td><time datetime="2026-10-06">6/10/2026</time></td>
+                    <td><time datetime="PT55M41S">55:41</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">The Last Clockwork Lamp</a></td>
+                    <td><time datetime="2026-09-29">29/9/2026</time></td>
+                    <td><time datetime="PT40M22S">40:22</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Winter Supply Boat</a></td>
+                    <td><time datetime="2026-09-22">22/9/2026</time></td>
+                    <td><time datetime="PT36M54S">36:54</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Ghost Stories From the Gallery</a></td>
+                    <td><time datetime="2026-09-15">15/9/2026</time></td>
+                    <td><time datetime="PT49M37S">49:37</time></td>
+                </tr>
+                <tr>
+                    <td><a class="episodesTableLink" href="episode.html">Why We Still Need Lighthouses</a></td>
+                    <td><time datetime="2026-09-08">8/9/2026</time></td>
+                    <td><time datetime="PT31M16S">31:16</time></td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </section>
+        </div>
+        <section class="recommendations" aria-labelledby="relatedTitle">
+        <h2 class="recommendationsHeading" id="relatedTitle">You may also like</h2>
+        <ul class="recommendationsList">
+            <li>
+            <a class="recommendationsLink" href="podcast.html">
+                <img class="recommendationsImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-02_mhot3j.png" alt="Cover of Midsummer Tales: a big yellow sun over fields and orange bushes" width="150" height="150" loading="lazy">
+                <span class="recommendationsTitle">Midsummer Tales</span>
+            </a>
+            </li>
+            <li>
+            <a class="recommendationsLink" href="podcast.html">
+                <img class="recommendationsImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131114/cover-04_twpviq.png" alt="Cover of Slow Tide: a small sailing boat on blue waves at sunset" width="150" height="150" loading="lazy">
+                <span class="recommendationsTitle">Slow Tide</span>
+            </a>
+            </li>
+            <li>
+            <a class="recommendationsLink" href="podcast.html">
+                <img class="recommendationsImage" src="https://res.cloudinary.com/dbtuho5h0/image/upload/v1796131115/cover-10_u6qpi3.png" alt="Cover of Island Hours: a tiny island with pines and a red cabin" width="150" height="150" loading="lazy">
+                <span class="recommendationsTitle">Island Hours</span>
+            </a>
+            </li>
+        </ul>
+        </section>
+    </main>
+    </div>
 </body>
 </html>
