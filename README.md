@@ -54,10 +54,10 @@ All media is hosted on **Cloudinary** and linked by URL, so nothing is stored in
 ## Screenshots
 
 ### Podcast list
-![Podcast list](https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/f_auto,q_auto,w_1400/screenshotIndex)
+![Podcast list](https://res.cloudinary.com/dbtuho5h0/image/upload/v1796133860/Captura_de_pantalla_2026-12-01_101914_nwikr7.png)
 
 ### Podcast detail
-![Podcast detail](https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/f_auto,q_auto,w_1400/screenshotPodcast)
+![Podcast detail](https://res.cloudinary.com/dbtuho5h0/image/upload/v1796133861/Captura_de_pantalla_2026-12-01_101929_oj2vg4.png)
 
 ### Episode detail
-![Episode detail](https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/f_auto,q_auto,w_1400/screenshotEpisode)
+![Episode detail](https://res.cloudinary.com/dbtuho5h0/image/upload/v1796133861/Captura_de_pantalla_2026-12-01_101947_oa0irt.png)
